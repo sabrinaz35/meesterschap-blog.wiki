@@ -72,4 +72,4 @@ Summary:hover {
 <details name=“set”></details> —> dan kan er een per keer geopend worden.
 
 <dialogs> —> dialog toon je
-<img width="1466" height="1552" alt="image" src="https://github.com/user-attachments/assets/a3d4e0bd-0608-4375-9eec-d841513ac770" />
+<img width="1466" height="1000" alt="image" src="https://github.com/user-attachments/assets/a3d4e0bd-0608-4375-9eec-d841513ac770" />
