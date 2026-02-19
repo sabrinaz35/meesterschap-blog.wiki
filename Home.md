@@ -115,7 +115,7 @@ Doe het later het inladen van de script:
 <script defer src>
 
 I don't care when you do it, just not now: 
-<script async src>
+<script async src></script>
 
 **Backward compatibility**
 Als iets ooit in 1 browser werkt, dan zou het in alle browsers altijd moeten werken.
