@@ -79,4 +79,6 @@ Summary:hover {
 **Voorbereiding spreker**
 Hij staat bekend om zijn lezingen van web monetization. Wat inhoud met micro-betalingen op basis van hoelang mensen op een website doorbrengen. Hij is een mobile device researcher en praat daarbij soms ook over viewports.
 
+Welke browser heeft volgens jou historisch de meeste invloed gehad op het web?
+
 
