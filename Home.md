@@ -81,4 +81,20 @@ Hij staat bekend om zijn lezingen van web monetization. Wat inhoud met micro-bet
 
 Welke browser heeft volgens jou historisch de meeste invloed gehad op het web?
 
+**Browser & support detection**
+_Geschiedenis over browsers._
+
+**wat is een browser?**
+Browser is een platform wat met het web connect.
+Browsers moeten dingen ophalen, hmtl, css, javascript engine(leest het daadwerkelijke javascript), DOM(document object model, kopie van je html voor javascript), AOM(accesibility object model, bijna hetzelfde als de dom, maar dan voor screenreaders etc. bijvoorbeel aria-labels kan hij wel lezen en de dom niet), interface.
+
+Node is dan niet met de dom.
+
+Parser is een stukje programma die een string neemt en kijkt wat erin zit. Leest tekst en vertaald naar instructies.
+
+Layout betekent hoe ziet de pagina eruit... er moet een stuk programma in zitten die html en css vertaald naar een visueel layout. Kijk uit met veranderingen van de layout. Doe niet te ingewikkeld.
+
+Rendering engine het centrale deel van de browser, alles behalve interface en javascript engine. Dus verantwoordelijk voor HTML, CSS en rendering en constructie van de dom en aom trees. --> Dit wordt voor verschillende browsers gebruikt. Chrome,ARC, opera, vivaldie --> Chromium/blink zij interpeteren de html, css, dom etc op dezelfde manier.
+
+
 
