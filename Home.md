@@ -96,5 +96,77 @@ Layout betekent hoe ziet de pagina eruit... er moet een stuk programma in zitten
 
 Rendering engine het centrale deel van de browser, alles behalve interface en javascript engine. Dus verantwoordelijk voor HTML, CSS en rendering en constructie van de dom en aom trees. --> Dit wordt voor verschillende browsers gebruikt. Chrome,ARC, opera, vivaldie --> Chromium/blink zij interpeteren de html, css, dom etc op dezelfde manier.
 
+Core: wat javascript een programmeertaal maakt. 
+
+**Render blocking**
+_Wachten met het inladen javascript tot de rest is ingeladen._
+
+- als eerst komt html binnen
+- we gebruiken css en javascript 
+
+grote javascripts pas in laten laden als html is ingeladen 
+- Async
+- onderin je html zetten
+
+Eerst css laten inladen en dan html zodat hij het dan meteen kan hij het meteen interpeteren.
+
+**Met grote javascript bestanden dit gebruiken:**
+Doe het later het inladen van de script:
+<script defer src>
+
+I don't care when you do it, just not now: 
+<script async src>
+
+**Backward compatibility**
+Als iets ooit in 1 browser werkt, dan zou het in alle browsers altijd moeten werken.
+--> als je doctype weglaat gaat het internet explorer 6 modus zitten.
+
+[form.object].elements --> laat meteen alles zien
+<body bgcolor="abdaca"> --> vroeger als je geen css doet maar dit bestaat nog op de web
+
+<frameset> --> ouder, om consistent layout te laten zien... dit bestaat omdat het moet blijven ondersteunen...
+- nu gebruiken we een <iframe>
+
+historische fouten worden nog steeds ondersteund.
+
+**Browsers als platform**
+"Browsers are the most hostile development platforms in the world" - Douglas Crockford
+
+json goed
+
+**korte geschiedenis**
+WWW browser (1990)--> eerste browser gebouwd door te Cern door Tim Berners-lee en consorten. 
+
+Internet zorgt eigenlijk ervoor dat het web naar jou toekomt.
+- tcp = transport control --> voor foutcontrole
+- ip = waar moet het heen
+- udp = voor de video's om het in te laden, geen foutcontrole gewoon laten zien zoals het is.
+
+web is herbouwd in 2019
+
+Kon je ook html in schrijven
+https://worldwideweb.cern.ch/ 
+
+Mosaic (1993) --> radicale inovatie voor mosaic - ervoor gezorgd om plaatjes te laten zien img tag\
+Netscap (1994) --> bijna hetzelfde als mosaic maar minder commercieel, moet je voor betalen.
+Internet explorer (1995) --> radicale nieuwheid, gratis 
+Opera (1995) --> om te laten zien hoe css werkte, maar bleef heel klein en betaald (bestaat nog, gebruik niet)
+IE 5 Mac (2000) --> eerste browser voor mac is anders dan de internet explorer voor microsoft
+
+Konqueror(2000) --> Was eerst een hobby project van wat gasten. Rendering engine verbeteren tot iets nieuws - safari
+Safari (2003) --> rendering engine van safari webkit, eerste drie jaar van peter paul koch hier javascript gerund
+Firefox(2004) --> soort van opvolger netscape 4 maar dan beter, rendering engine gecco
+Safari IOS (2007) --> mobiele browser met touch events nokia en blackberry hadden al browser ook door google
+Chrome (2008) --> apple wilde niets nieuws in hun webkit en toen gingen ze over naar blink
+Flow (2020) --> Engels bedrijf die dingen voor tv's maken. Hij ondersteund css niet goed.
+Ladybird (2024) --> de maker gemaakt om van zijn drugsgebruik af te komen 
+
+
+
+
+
+
+
+
 
 
