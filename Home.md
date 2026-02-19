@@ -161,8 +161,12 @@ Chrome (2008) --> apple wilde niets nieuws in hun webkit en toen gingen ze over 
 Flow (2020) --> Engels bedrijf die dingen voor tv's maken. Hij ondersteund css niet goed.
 Ladybird (2024) --> de maker gemaakt om van zijn drugsgebruik af te komen 
 
+Core browsers nu:
+- chrome
+- firefox
+- safari
 
-
+Igalia --> Spaans bedrijf die zich sterk richten op rendering engines. Zoals grid. Geen browsermakers maar weten veel van browsers af.
 
 
 
