@@ -169,6 +169,56 @@ Core browsers nu:
 Igalia --> Spaans bedrijf die zich sterk richten op rendering engines. Zoals grid. Geen browsermakers maar weten veel van browsers af.
 
 
+## Nils Binder 4 maart 
+### CSS to the rescue 
+
+[His webairw](ichimetz.com)
+
+At [9elements](9elements.com)
+There are three units:
+* Communication design
+* Biggest unit -> Product development
+* Web development unit --> simple websites but also the frontend development of the product development.
+
+Hij heeft UX gedaan voor een app voor een voetbalclub. Dit is een van de grootste projecten waar hij aan gewerkt heeft en iedereen gebruikt dit.
+
+OECD -> daar was het minder, want je zou er minder goed bij kunnen komen.
+Veel gekeken naar kleuren en of ze toegankelijk gebruikt kunnen worden. En of iets toegankelijk is.
+
+Some speakers at hthe css conference in 2023:
+Tinkerer by night - by Sanne 
+Creative coding - Jhey Topkins
+Personal websites - Sophie Koonin 
+Building components - Stephanie Eckles
+structuring en restructuring - Manuel Matuzovic
+Selector performance - Patrick Brosset
+
+Ze gebruikte photoshop om een website te bouwen. Vandaag de dag dat is voornamelijk Figma. De interface van Figma is gewoon veel makkelijker om te gebruiken dan die in photoshop en is bijna gelijk aan hoe je het moet doen in css. Zelfs de auto-layout is hetzelfde als flexbox. Ook de variabele kleuren komen overeen met die van css. In ieder geval de manier ervan.
+
+Vasilis zei toen tegen hem:  photoshop gebruikte deden wij dingen die nog niet mogelijk waren op het web.
+
+Tailwind en nu hebben we AI, figma -> web development omgeving is dit nu.
+
+Kijk niet naar pixels maar kijk wat de ratio is van elkaar. Daarbij zou je css grid moeten gebruiken 1/3,2/3 en 3/3 etc. -> grid-template-columns
+
+`.fancy-text {
+display:grid;
+grid-template-columns: 2fr 3fr auto 1fr;
+
+h1 {
+grid-column: 2/4}
+p {grid-column: 3/4}`
+
+Het past zich aan op basis van het scherm en een max-width aan de paragraaf geven. Dit is dus mooier op een groot scherm, maar niet op mobiel want te weinig ruimte.
+
+
+
+
+
+
+
+
+
 
 
 
