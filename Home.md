@@ -199,8 +199,7 @@ Vasilis zei toen tegen hem:  photoshop gebruikte deden wij dingen die nog niet m
 
 Tailwind en nu hebben we AI, figma -> web development omgeving is dit nu.
 
-#### display grid
-
+**Display grid**
 Kijk niet naar pixels maar kijk wat de ratio is van elkaar. Daarbij zou je css grid moeten gebruiken 1/3,2/3 en 3/3 etc. -> grid-template-columns
 
 `.fancy-text {
@@ -213,8 +212,7 @@ p {grid-column: 3/4}`
 
 Het past zich aan op basis van het scherm en een max-width aan de paragraaf geven. Dit is dus mooier op een groot scherm, maar niet op mobiel want te weinig ruimte.
 
-#### animation
-
+**Animation**
 Je kan ook animaties laten zien in stappen in plaats van ease-in etc en dat doe je met:
 `animation: stop-motion 3s steps(31 , end) infinite`
 
@@ -222,14 +220,16 @@ De achtergrond is een lange strip met fases. Dan op basis van aantal stappen vul
 
 mix-blend-mode: difference; -->  inverts de kleuren
 
-#### sub grid
-
+**Sub grid**
+[De blog hierover](https://9elements.com/blog/building-a-multi-stage-timetable-with-modern-css-using-grid-subgrid-round-and-mod/)
 Laten groeien van blokken ten aanzicht van andere blokken als je bijvoorbeeld een tijdschema hebt. en eentje heeft 3 activiteiten in een uur en de ander is een blok van een uur.
 
 subgrid gebruik je dan om de items te displayen - als de ene rij groeit dan groeien de andere mee.
 grid-template-rows: subgrid;
 
-In de blog staat hier meer over beschreven. 
+In de blog staat hier meer over beschreven.
+
+timetable head toevoegen, zodat je een sticky kan gebruiken deze staat dan direct boven de timetable body.
 
 
 
