@@ -199,6 +199,8 @@ Vasilis zei toen tegen hem:  photoshop gebruikte deden wij dingen die nog niet m
 
 Tailwind en nu hebben we AI, figma -> web development omgeving is dit nu.
 
+#### display grid
+
 Kijk niet naar pixels maar kijk wat de ratio is van elkaar. Daarbij zou je css grid moeten gebruiken 1/3,2/3 en 3/3 etc. -> grid-template-columns
 
 `.fancy-text {
@@ -211,9 +213,23 @@ p {grid-column: 3/4}`
 
 Het past zich aan op basis van het scherm en een max-width aan de paragraaf geven. Dit is dus mooier op een groot scherm, maar niet op mobiel want te weinig ruimte.
 
+#### animation
 
+Je kan ook animaties laten zien in stappen in plaats van ease-in etc en dat doe je met:
+`animation: stop-motion 3s steps(31 , end) infinite`
 
+De achtergrond is een lange strip met fases. Dan op basis van aantal stappen vul je de animatie in. Als je het dan niet zo doet en alleen linear gebruikt, dan gaat hij als een afbeelding werken en dat is dan niet wat je wilt.
 
+mix-blend-mode: difference; -->  inverts de kleuren
+
+#### sub grid
+
+Laten groeien van blokken ten aanzicht van andere blokken als je bijvoorbeeld een tijdschema hebt. en eentje heeft 3 activiteiten in een uur en de ander is een blok van een uur.
+
+subgrid gebruik je dan om de items te displayen - als de ene rij groeit dan groeien de andere mee.
+grid-template-rows: subgrid;
+
+In de blog staat hier meer over beschreven. 
 
 
 
