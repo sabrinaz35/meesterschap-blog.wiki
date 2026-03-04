@@ -203,6 +203,7 @@ Kijk niet naar pixels maar kijk wat de ratio is van elkaar. Daarbij zou je css g
 `.fancy-text {
 display:grid;
 grid-template-columns: 2fr 3fr auto 1fr;
+}
 
 h1 {
 grid-column: 2/4}
