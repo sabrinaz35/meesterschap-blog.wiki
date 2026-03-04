@@ -169,9 +169,7 @@ Core browsers nu:
 Igalia --> Spaans bedrijf die zich sterk richten op rendering engines. Zoals grid. Geen browsermakers maar weten veel van browsers af.
 
 
-## Nils Binder 4 maart 
-### CSS to the rescue 
-
+## Nils Binder 4 maart  CSS to the rescue 
 [His webairw](ichimetz.com)
 
 At [9elements](9elements.com)
@@ -232,7 +230,12 @@ In de blog staat hier meer over beschreven.
 timetable head toevoegen, zodat je een sticky kan gebruiken deze staat dan direct boven de timetable body.
 
 
+**first line selector **
+Daarmee selecteer je dan de eerste line van de tekst die in beeld is.
+--> first-line net als first-child selector
 
+**view transitions**
+Tussen verschillende pagina's een transition, van de ene en de andere pagina te switchen binnen hetzelfde scherm
 
 
 
