@@ -334,8 +334,17 @@ inline-size en block-size gebruiken in plaats van width en height.
 Tab door je hele formulier heen!!!!!!!
 
 **Screenreader**
-* 
-* 
+* Label van het veld wordt voorgelezen als het veld gefcused krijgt
+* De beschrijving wordt voorgelezen als het veld focus krijgt
+* verplichte velden aangeduid voor het lezen
+* foutmeldingen en feedback onderbreken de gebruiker niet bij het invullen
+role status role is blur gebruiker in plaats van aria-live polite
+
+* Positieve status berichten sturen zoals formulier verzonden + bevestiging van verzonden formulier
+
+* Foutmeldingen voorgelezen worden
+* Foutmelding legt uit wat er opgelost moet worden
+
 
 
 
