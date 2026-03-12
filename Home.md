@@ -238,8 +238,67 @@ Daarmee selecteer je dan de eerste line van de tekst die in beeld is.
 **view transitions**
 Tussen verschillende pagina's een transition, van de ene en de andere pagina te switchen binnen hetzelfde scherm
 
-## Robbert Broersma + Yolijn van der Kolk 12 maart 
+## Robbert Broersma + Yolijn van der Kolk 12 maart
+Van bedrijf Frameless 
 **FF formulieren maken met NL Design System richtlijnen**
+
+**Tips formulieren maken:**
+**Opbouw van formulier:**
+* Introductie tekst --> wat kunnen ze verwachten
+* Informatie vragen die nodig is --> Dus niet vragen naar onnodige gegevebs.
+* Gebruiker kan voor een inzending de ingevoerde waardes controleren, wijzigen of ongedaan maken
+* Na volgende of verzenden verschijnt een samenvatting van alle fouten
+* Na verzenden een duidelijke bevestiging
+
+Uitlijnen aan een kant zodat het overzichtelijk en makkelijk te scannen zijn.
+
+Een blok met meldingen bovenin de formulier, zodat er een opsomming is voor de gebruiker om te zien wat ze fout hebben gedaan.
+Bovenin omdat zodra je weer tabt dat je bij de eerst volgende input fields terecht komt.
+
+Een tussentijds opslaan button, zodat je het wegens redenen kan opslaan. 
+
+Een printbutton voor mensen die het willen printen.
+
+**Inhoud van een formulier**
+* Alleen informatie vragen die nodig is
+* Verplichte velden goed aangeven
+* Uitleggen waarom specifieke informatie nodig is
+* Niet info twee keer vragen
+* geen jargon of gekke afkortingen gebruiken
+
+**Componenten**
+* Componenten gebruiken die al goed zijn, goed duidelijke contrasten, met een juiste achtergrondkleur
+* Subtiele tekste als beschrijvingen en van de placeholder moet voldoende contrast hebben
+* 44px 44px id gebruiksvriendelijker voor de componenten --> checkboxes min-width en min-height op die componenten aangeven in de css
+
+
+**Design van het formulier**
+* Staan buttons aan het eind van de regel zoals volgende, plaats de buttons aan het begin van de regel
+* De voortgang wordt getoond boven het formulier in tekst stap 2 van 4
+* De navigatie (volgende, vorige, annuleren) in consistent in elke stap
+* Het is duidelijk in welke stap het formulier daadwerkelijk wordt verzonden --> Zet alle buttons onderin in een list, andere label etc
+* Elk invoerveld heeft een zichtbaar label dat boven het veld staat 
+* Er staat verplicht en niet verplicht bij. Beter niet verplicht
+
+**Flow van het formulier**
+* Staat heb op een logische volgorde?
+* Zijn er meerder contactmogelijkheden om hulp te krijgen, e-mail, chat, telefoon
+* Wordt het op meerdere plekken aangeboden
+* voortgang getoodn boven het formulier in tekst bijvoorbeeld stap 2 van 4.
+
+**Label**
+* Label linken aan input
+* Juiste termen in de labels geen afkortingen en jargon --> zet uitleg buiten de label
+* Andere code voor een label zoals aria-label="" 
+* describedby: verschillende id's aan meegeven. als memo --> ariaerrormessage? wordt niet helemaal ondersteund. (aria-describedby="idEen idTwee"
+
+**Makkelijker invullen**
+* Als gebruiker is ingelogd wordt bekende gegevens al ingevuld
+* Knippen en plakken overal laten toestaan
+* Controleer of je browser autocomplet toestaat 
+
+
+
 
 
 
