@@ -297,6 +297,16 @@ Een printbutton voor mensen die het willen printen.
 * Knippen en plakken overal laten toestaan
 * Controleer of je browser autocomplet toestaat 
 
+**Beschrijvingen**
+* Belangrijke uitleg zichtbaar
+* Extra uitleg bij een formulier zijn gekoppeld met aria-describedby op het formulier element, zoals <input> of <select> 
+- Beschijf foutmedlingen
+- Feedback zoals "42 van de 100 tekend" of "Je wachtwoord voldoet aan de eisen"
+* Zet foutmelding voor invoerveld voor de screenreader
+* Als het complexe vragen zijn maak er dan een meerstaps formulier van
+* aria-describedby voor een radio/checkbox zet het op de fieldset
+
+
 
 
 
