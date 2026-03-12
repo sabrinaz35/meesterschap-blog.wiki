@@ -306,9 +306,36 @@ Een printbutton voor mensen die het willen printen.
 * Als het complexe vragen zijn maak er dan een meerstaps formulier van
 * aria-describedby voor een radio/checkbox zet het op de fieldset
 
+**Controleren**
+* Laatste stap samenvatting met ingevoerde gegevens
+* Mogelijkheid om het te wijzigen of controleren of ongedaan maken
+* voorkom met <bdi translate="no"> dat de gebruiker zelf heeft ingevoerd, wordt vertaald. --> zet je alleen om de ingevulde informatie 
 
+inline-size en block-size gebruiken in plaats van width en height.
 
+**Bevestiging**
+* Gewoon een duidelijke bevestiging geven of verwijzen waar het te vinden is
 
+**Validatie**
+* De regels van onvoerveld moet vooraf duidelijk zijn, welke tekens en hoelang een tekst mag zijn
+* Boven formulier aangeven wat verplicht is en niet-verplichte is
+* geen onnodige minimum en maximum tekens
+* Invalid wacht tot de gebruiker klaar is.
+
+**design foutmelding**
+* Een duidelijk icoon wat duidelijk is 
+
+**Toetsenbord**
+* Doorloop het formulier met een toetsenbord
+* elk invoerveld elke button moet beriekbaar zijn met tab toets
+* Tabvolgorde moet logisch zijn
+* focus indicator moet zichtbaar zijn
+
+Tab door je hele formulier heen!!!!!!!
+
+**Screenreader**
+* 
+* 
 
 
 
