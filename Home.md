@@ -346,6 +346,7 @@ role status role is blur gebruiker in plaats van aria-live polite
 * Foutmelding legt uit wat er opgelost moet worden
 
 
+## Rosa - 2 april 2026
 
 
 
