@@ -347,6 +347,47 @@ role status role is blur gebruiker in plaats van aria-live polite
 
 
 ## Rosa - 2 april 2026
+**Hackers united**
+Zij heeft 10 jaar geleden deze minor gedaan.
+
+**Alternative infrastructure**
+Eigen server hosten.
+
+Ze maakt coole dingen zelf zoals een syntasizer. Eerste hands-on ervaring met hardware, servers, websites en networking kan creeeren.
+Skill sharing. -> DIY DIWO
+
+Planned obsolenscd werkt reperatie en hacken actief tegen, enige optie lijkt nieuwe kopen. Grotere afhankelijkheid.
+* grotere afhankelijkheid van big tech.
+* Niet alleen consument maar ook als producent, en ook de overheid.
+* 
+
+Waar leeft je website -> de cloud, maar het zijn gewoon gebouwen. 
+
+**Kan het ook anders?**
+Ja. 
+* Raspberry pi -> low tech magazine.
+* Rosa travelling server -> eentje waarmee je kan samenwrken
+* Eco-driven server, je moet actief onderdeel aan deelnemen om erbij te horen
+
+Server: Een computer waar je je html bestand opzet en vanuit iets anders dan bij kan komen. Een computer en een server.
+
+Door te kiezen voor oude hardware, ga je anders nadenken over je maak proces. 
+
+Het heeft impact op de keuze in frameweorks, en de snufjes html/css/javascript.
+Static site generator --> minder impact op server, leesbare code, if all fails hebben we de markdown nog!
+
+
+* linux --> hardcore kant
+* yuno host --> kan je makkelijk een webserver kunnen maken
+
+Zelf hosten: 
+- Git (gitea, forgejo)
+- Messaging platform (zulip, libera chat)
+- je eigen websites 
+- een radio show? icecast2!
+
+LAG social evening elke vrijdagavond in Amsterdam --> Vondelpark in de buurt.
+Elke donderdag avond in Rotterdam.
 
 
 
