@@ -390,13 +390,57 @@ LAG social evening elke vrijdagavond in Amsterdam --> Vondelpark in de buurt.
 Elke donderdag avond in Rotterdam.
 
 ## Johan Huijkman 9 april
-**Accessibility**
+Voorheen werkzaam in Q42. 
+**Stichting Accessibility**
 Je gaat het pas zien als je het doorhebt en je hoort het pas als je luistert.
 
+Hij liet iets horen wat heel snel afspeelt. Het leek op de manier waarop je iets afrekent bij bol.com via de screenreader. Maar het duurt wel heel lang. Maar het was de homepage van bol.com.
+
+9292 -> opende voor hem zijn ogen omdat het totaal niet goed was wat hij had gemaakt.
+
+4 basisprincipes wcag:
+- Perceivable
+- Operable
+- Understandable
+- Robust
+
+Er zit een enorme focus met een visuele beperking, veel meer dan laaggeletterde. Het is een handig hulpmiddel, maar het is niet het enige wat je nodig hebt. Je kan het je anders interpeteren, en daar kan je heel erg de mist mee ingaan.
+
+Als het niet belangrijk is voor de inhoud kan je het als decoratief bestempelen, en dan kan je het beter leeg laten. De alt attribuut heb je nodig, maar je kan hem wel gewoon leeg laten.
+
+Je hoeft niet extra knoppen te maken om iets over te slaan, dit zorgt alleen maar voor extra elementen die worden voorgelezen. 
+
+H zorgt dat je met de screenreader van kop naar kop te gaan. Rik gaat vaak van kop naar kop.
+
+De oplossingen die je verzint, verzin je voor jezelf, dus eigenlijk moet je er samen met iemand naar kijken. 
+
+_Martijn:_
+_- Wat maakt het voor hem moeilijk?_
+_Hij heeft trillende ogen, het kost hem veel energie om concentratie bij lange teksten te houden._
+_Hij bekijkt alles uitvergroot en daar lijkt de site niet voor gebouwd te zijn._
+
+_- Wat heeft hij nodig?_
+_Een menu die aan de kant gaat. Iets wat gebouwd is om extra uitvergroot te worden, wat daarop reageerd._
+_Nog meer dan responsive dan responsive._
 
 
+_Websites worden vaak getest op 200% maar wat voor de mensen die nog meer moeten inzoomen. In en uitsliden. Informatie die wat meer bij elkaar moet meer bij elkaar te zetten._ 
 
+Er zijn snelfuncties binnen een screenreader, daar moet je hem op wijzen en niet opnieuw te bedenken. 
 
+_Naduah:_
+_- Wat maakt het voor haar moeilijk?_
+_Artritis en hypermobiliteit, felle kleuren triggert migraine. Veel info door elkaar is te veel moeite, veel moet zoeken en veel moet klikken dan krijgt ze last van haar handen. _
 
+_- Wat heeft hij nodig?_
+_Duidelijke lijnen in de website. Met niet te veel klikken. Ervoor zorgen dat er een darkmode is of de mogelijkheid om het aan te passen. _
 
+_Guido:_
+_- Wat maakt het voor haar moeilijk?_
+_Visuele en audio prikkels het komt allemaal veel te hard binnen. Het wordt dan ervaren als overlast._ 
+
+_- Wat heeft hij nodig?_
+_Concreetheid, duidelijkheid met het invullen van inputs. Geen poespas. Voorspelbaarheid, een vast patroon._
+
+Je moet geen aannames nemen over wat een gebruiker wilt. 
 
