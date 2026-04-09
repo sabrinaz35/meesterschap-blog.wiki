@@ -389,7 +389,9 @@ Zelf hosten:
 LAG social evening elke vrijdagavond in Amsterdam --> Vondelpark in de buurt.
 Elke donderdag avond in Rotterdam.
 
-
+## Johan Huijkman 9 april
+**Accessibility**
+Je gaat het pas zien als je het doorhebt en je hoort het pas als je luistert.
 
 
 
