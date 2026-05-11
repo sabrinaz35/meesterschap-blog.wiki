@@ -444,3 +444,64 @@ _Concreetheid, duidelijkheid met het invullen van inputs. Geen poespas. Voorspel
 
 Je moet geen aannames nemen over wat een gebruiker wilt. 
 
+## The web you want - 17 april 2026 
+
+The web you want 
+
+Marleen stikker - open social web
+1994 Eerste publieke sociale media platform
+
+De grote baden bepalen wat en hoe onze toekomst eruit gaan zien (bazen van facebook etc) 
+
+What’s at stake: 
+- Dat apparaten meekijken en meeluisteren
+- leefbare planeet 
+- Strategische autonomie 
+- Democratische rechtsorde 
+- Mentale gezondheid 
+
+We weten ook hoe het werkt, dat we verslaafd raken aan bepaalde patronen, die problemen zijn door ons gedesigned 
+
+Hoe? 
+Reguleren is the key, 
+tegen misleidende algoritmes 
+
+Het zijn de ethieken van musk en niet een neutrale value 
+
+Hidde de Vries  - a web that serves us all
+
+Ze voorspellen dat in 2030 dat we het dubbele aan hectare voor de servers etc hebben dan nu 
+
+Web sustainability guidelines - 
+
+Website size is a choice, je zou je hero image weg kunnen laten maar is technisch gezien makkelijker 
+
+We need to be Ethical en morally aware 
+Dark patterns on the web
+
+Accessibility 
+
+Web needs to be fun not like all perfume sites 
+
+Sanne Peters - a kinder and gentler web 
+
+The web is everywhere and it’s forced on you
+
+It should be easy safe and pleasant 
+
+Expand your worldview, learn about other peoples lives xperiences 
+- talk to people
+- Lees boeken
+- Bekijk een film 
+- Gather a network and people who can help you or motivate you
+- Go help others and achieve their great ideas
+
+Justus 
+Studio gibly films
+The is specifiek 
+A is variabel 
+
+
+Niels 
+Crazy dingen met flamethrowers en lasers 
+
