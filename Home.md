@@ -444,7 +444,8 @@ _Concreetheid, duidelijkheid met het invullen van inputs. Geen poespas. Voorspel
 
 Je moet geen aannames nemen over wat een gebruiker wilt. 
 
-## Kevin Powell - new css toolkit - smashing workshop aantekeningen 
+## Kevin Powell - new css toolkit 16 april 2026
+- smashing workshop aantekeningen 
 
 [New-css-toolkit-2026.kevinpowell.co](http://new-css-toolkit-2026.kevinpowell.co/) 
 
