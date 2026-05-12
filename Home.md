@@ -444,6 +444,178 @@ _Concreetheid, duidelijkheid met het invullen van inputs. Geen poespas. Voorspel
 
 Je moet geen aannames nemen over wat een gebruiker wilt. 
 
+## Kevin Powell - new css toolkit - smashing workshop aantekeningen 
+
+[New-css-toolkit-2026.kevinpowell.co](http://new-css-toolkit-2026.kevinpowell.co/) 
+
+https://codepen.io/editor/kevinpowell/pen/019d6d9a-4d05-760a-91e2-94c70204ef29/a21c2c7befc44cf24454abe89fff7a58 
+- Command p 
+
+Support check: [Caniuse.com](http://caniuse.com/)   
+
+Baseline is al 2 jaar beschikbaar 
+Widely available is minder dan 2 jaar available 
+
+Nesting:
+- Native css nesting, hoe we het al doen - he kan je media query ook nesten 
+- &:: kan zorgen voor een specificity probleem, het is dezelfde specificity als de parent
+
+is()/where(): 
+Je kan alles selecteren binnen de ()
+:Where() is hetzelfde maar dan zonder specificity 
+- Je kan hier ook in nesten
+
+@layers:
+Create own cascade in stylesheet 
+- Je kan verschillende prioriteiten ermee definiëren.
+- Base layer general styles h1 p etc.
+- Component layer zoals buttons Enzo
+De order is belangrijk, base, layout, components
+Laatste laag is belangrijkste 
+
+@layer reset, base, layout: Dit is de volgorde van de layers.
+Je kan dit in de dev tools zien welke als eerste komt. 
+
+Alles wat erbuiten valt wins! En is automatisch de hoogste prioriteit.
+- Je kan ze nesten en dat werkt op dezelfde manier 
+
+Don’t use them om te scoren, zoals button layer of card layer
+
+@scope:
+It doesn’t come with any specificity like layers.
+
+@scope(//name//) {
+}
+
+Je kan het meermaals gebruiken, maar hoe lager je het zet dan overschrijft hij de vorige. 
+:scope pseudoclass kan je gebruiken om erin te nesten of de ‘&’ gebruiken.
+
+@scope(article) to figure {
+	img{}
+} 
+“bekijk alle afbeeldingen binnen een article, maar niet als het binnen een figure is dan niet” Oftewel to the figure and move on. 
+
+GRID
+Grid-column-end is handiger om vanaf dat punt te tellen dus dan vanaf  -1.
+Je zou overal grid voor kunnen gebruiken
+
+Intrinsic sizes is wat de browser denkt hoe groot het zou moeten worden.
+
+Grid-auto-flow, hier worden rijen en columns mee gemaakt
+
+grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); om een soort van intrinsic size te krijgen, maar dan met grid
+
+grid-template-columns: repeat(auto-fill, minmax(min(450px, 100%), 1fr)); Je kan er een min in zetten om het zo ook responsive te houden zodra het kleiner wordt dan 450px
+
+Auto-fill or auto-fit
+Auto-fill past zich aan de columns en voegt dan leeg ruimte toe om het op te vullen — gebruik om de template evengroot te houden bij bijvoorbeeld cards bij het filteren.
+Auto-fit zorgt voor dat hij de hele ruimte opneemt als er niet genoeg elementen zijn
+
+
+Media queries and why to use pixels instead of rems: 
+https://www.joshwcomeau.com/css/surprising-truth-about-pixels-and-accessibility/ 
+
+
+SUBGRID
+Subgrid neemt de grid template over van de parent
+Gird-template-columns: subgrid;
+De gap neemt hij ook over van de parent, maar kan je overschrijven door het gewoon opnieuw te declareren 
+- YOU must span to use grid
+grid-column: span 2; —> op de diegene waar je de subgrid op hebt staan.
+
+https://stripe.dev/ —> zij hebben subgrids in subgrids in subgrids.
+
+Als je voor rijen wilt gebruiken en je weet niet hoeveel rows er zijn gebruik dan 99
+grid-row: span 99;
+En zet hierbij de gap ook daarbij en niet op de parent, want gap zorgt ervoor dat er op elke 99 element een gap komt te staan ondanks dat er niks is.
+Of zo —> en dan kan het wel op de parent —>  gap: 0 1rem;
+
+
+Object-fit: cover; cropt de afbeelding naar de size en squished niet de size van de afbeeldingen.
+ - Contain keep de entire image and leave space
+- Scale-down is same ass the contain, but only scales down
+
+Gap decorations is coming
+chrome://flags/ — experimental en dan kan je nieuwe features testen en zien.
+
+Container queries:
+Container-type:; inline-size en size —> deze zet je op de elementen
+Dan zet je de @container gaat dan op de parent. 
+
+Limitations: 
+Hij kan niet naar zijn eigen grootte kijken, maar juist naar eentje erbuiten, naar de parent van het element.
+Intrinsicly sized elements fall apart, dus je kan { flex: 1;} dus je kan daardoor de grootte zien waarin hij groeit.
+
+
+    border-radius: 8px;
+    corner-shape: scoop, bevel, notch, squircle, superellipse(-.6); — voor in de hoekjes om daar, je kan ook meerder doen en je kan het animereren
+
+clamp(De kleinste, ideal value + 1rem, grootste ) 
+‘+ 1rem’ dan heeft inzoomen ook impact.
+
+https://utopia.fyi/ 
+
+Masonry — display: grid-lanes; —> voor een soort Pinterest layout 
+
+Dialog
+In de html, command="show-modal” commandFor="my-dialog” bij de button —> wat je bij commandFor invult is een id bij het element wat geopend moet worden 
+
+
+:focus-visible
+Op klik is het er niet, maar als je er naar tabt dan is het er wel. Maar bij inputs blijft het wel, het is verder bij buttons Enzo het geval. 
+
+Valid/invalid
+Het is bijna hetzelfde als de user-valid alleen wat beter voor het gebruik voor de browser
+:valid:not(:placeholder-show):not(:focus) {
+}
+
+ - Pattern attribute
+
+
+Transition-behavior
+: allow-discrete; —> is the only one able, voor values om een betere overgang te krijgen
+
+Hiermee kan je display none naar display block animeren.
+Transition: display 2s, opacity 2s, overlay;
+Transition-behavior: allow-discrete;
+
+&[open] {
+	
+	@starting-style {
+.. it starts here 
+		}
+}
+
+De order is hier heel belangrijk!!! Starting style moet helemaal onderaan.
+
+
+    transition: display 2s, opacity 2s, translate 2s;
+    transition-behavior: allow-discrete;
+    /* from open to this  */
+    translate: 0 100%;
+    opacity: 0;
+    
+
+    &[open]{
+      opacity:1;
+      translate: 0 0;
+
+      @starting-style {
+        opacity: 0;
+        translate: 0 -100%;
+      }
+    }
+
+Popover
+&:popover-open {} in plaats van [open]
+
+
+Scroll-driven-animations
+Animation-timeline: view();
+Animation-timeline: scroll();
+
+Animation: both; — both betekent als je op 0% bent blijf op 0%
+
 ## The web you want - 17 april 2026 
 
 The web you want 
