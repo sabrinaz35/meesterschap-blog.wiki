@@ -732,6 +732,9 @@ strategieen:
 - demonstrate
 - enforce
 
+**Privacy op het web**
+iets over addblockers
+
 
 
 
