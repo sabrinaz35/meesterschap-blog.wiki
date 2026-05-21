@@ -678,3 +678,61 @@ A is variabel
 Niels 
 Crazy dingen met flamethrowers en lasers 
 
+## Hans de Zwart - 21 mei 2026
+**Privacy **
+- Eerst op een rij staan of je iets te verbergen hebt.
+
+Wat is privacy eigenlijk?
+3 elementen
+- Individueel recht, met rust gelaten worden, jezelf kunnen zijn.
+- Sociaal recht, in elke context anders wil kunnen zijn.
+- Een democratische noodzaak, autonoom je mening kunnen vormen.
+
+Wat je wel en niet wilt delen verschilt per context. Bijvoorbeeld bij de dokter deel je andere dingen.
+
+Helen Nissenbaum: privacy moet je zien als contextuele integriteit - Er worden geen onverwachte dingen gedeeld met onverwachte partijen.
+
+Het gaat dus ook over controle.. 
+
+Never reveal your identity, want soms weet je niet wat er mee gevraagd/ bedoelt wordt
+
+AVG - eigenlijk common sense over hoe je met elkaar om zou moeten gaan. Geld over alles wat met personen te maken heeft.
+IP wordt gezien als persoonsgegevens.
+
+Je moet een reden(grondslag) hebben om het te gebruiken
+- Toestemming, die moeten vrij en geïnformeerd zijn en kan worden ingetrokken.
+- Noodzakelijk voor het uitvoeren van een overeenkomst 
+- Wettelijk verplicht
+- Bij een vitaal belang
+- Bij een algemeen belang voor het openbaar gezag
+- Bij een gerechtvaardigd belang
+
+Daarbij geldt doelbinding, je mag data gebruiken voor dat doel en niks anders. 
+
+Je hebt rechten:
+- Je mag je gegevens inzien, corrigeren en aanvullen
+- Recht op vergetelheid
+- Je mag je data meenemen naar een andere partij
+- Door de avg is data over personen niet alleen een asset
+- Data over personen is ook een liability
+- om aan de wet te voldoen moet je een stratgie toepassen van dataminimalisatie.
+
+**Privacy by design**
+- vaak met cryptografie en slimme algoritmische oplossingen - hashes, blind signatures
+-
+
+strategieen:
+- minimise 
+- sperate
+- abstract
+- hide
+
+- inform
+- control
+- demonstrate
+- enforce
+
+
+
+
+
