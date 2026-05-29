@@ -736,6 +736,69 @@ strategieen:
 iets over addblockers
 
 
+## Bezoek aan Q42 - 29 mei 2026
+
+Bouwt digitale producten die het leven van mensen slimmer, beter en leuker maken 
+Voor bedrijven zoals: 
+- HEMA 
+- De mol
+- Efteling
+- KLM 
+- Rijksmuseum
+- Philips hue backend 
+- Hitster 
+Daarvoor diverse spints dat is per bedrijf anders 
+
+“Happy place for nerds” 
+
+Flora design system- a sustainable system for greenchoice 
+1. Briefing een systeem een taal meerdere teams 
+Consistency en efficiency 
+
+
+
+1. Interdisciplinary werken
+Design system en Front end Assesment en dan opdelen in eigen framework voor maturity en vertaald naar een roadmap.
+- huidige niveau naar gewenst niveau en dan hoe kunnen zij dit bereiken en hoelang gaat dit duren om die maturity te bereiken
+Mental model: zelfde taal spreken
+￼![alt](
+<img width="3024" height="4032" alt="Q42" src="https://github.com/user-attachments/assets/79ccbaa0-0577-48a1-a631-21494782619e" />
+)
+
+
+1. Grote klanten
+
+Meer stakeholders en afhankelijkheden, beslissingen nemen kost tijd
+Wees zelfverzekerd en n geef aan dat ze ons moeten vertrouwen 
+Veel houden aan regels en wetten, brand guidelines en bedrijfsprotecollen 
+
+1. Werken met ai
+Waar veranderingen zijn liggen ook vaak kansen. Content generatie gaat snel en soepel, als je het als een peuter behandelt voorbeeld doet volgen 
+
+Wanneer?
+- programming voor debuggen
+- Rubberducking gebruikt het als sparringpartner om tot nieuwe ideeen en inzichten te komen 
+- Als het herhaaldelijk werk is, niet steeds de nieuwe features te herhalen
+- Als controle op abstracte onderwerpen, security performance onderliggende functionaliteiten van tools en frameworks
+- Boring stuff, documentatie change logs commit message plannen uitschrijven 
+Claude 
+Opus4.7
+
+Niet: 
+- als het creativiteit vereist, een nieuwe feature of een component zeek specifiek aan situaties of portalen 
+- Als je zelf niet weet wat er gebeurd, laat het niet een hele feature bouwen zonder dat je weet wat er gaande is 
+- Fun stuff, je kiest een beroep voor een reden wordt niet lui
+
+1. A tot y - accessibility 
+
+Hoog in prioriteit?
+- make the bound as small as possible, 
+
+- Don’t reinvent the wheel 
+Embla carrousel goed voor carousellen 
+Altijd een goede solide basis hebben
+- remove every excuse 
+Doe een audit en voorkom hoge boetes, dus eigenlijk een stok achter de deur 
 
 
 
