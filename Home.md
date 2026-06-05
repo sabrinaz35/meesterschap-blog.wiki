@@ -800,5 +800,61 @@ Altijd een goede solide basis hebben
 - remove every excuse 
 Doe een audit en voorkom hoge boetes, dus eigenlijk een stok achter de deur 
 
+## Bezoek aan Voorhoede - 4 juni 2026
+
+Mix blend modesss wel cool 
+
+Video’s/gif doorsturen naar een klant werkt vaak beter dan een afbeelding zelf.
+
+Veel uitleggen maar niet te veel uitleggen. 
+
+Apart html element <ruby> voor Japanse tekens 
+
+
+Nl design system 
+Manier om een design system mee te bouwen 
+
+Offline first 
+PWA progressive web app, het nabootsen van app gedrag op het web 
+- Offline zie je gecachede content en als je dan online bent dan kan je het synchroniseren 
+1. Kernprincipes:
+- geen verbinding 
+- Lokaal opslaan later synced
+2. Gebruikersvoorwaarden
+- altijd toegang vliegtuig/buitengebied 
+- Snellere interface geen wachttijd 
+- Besparing op data 
+3. Uitdagingen en oplossingen 
+- conflictbeheer -> wie heeft autoriteit
+- Slimmer caching en data pruning 
+- Duidelijke sync status- feedback 
+4. Wanneer kiezen?
+- slechte connectiviteit verwacht
+- Kritieke data toegang 
+- Productiviteit en field tools 
+
+Proces tussen je web en de connectie plaatsen 
+
+3 webtechnologien: 
+- servers workers en caching 
+Intelligente tussenlaag voor netwerkverzoeken
+- Local storage en databases 
+IndexDB voor complexe structure 
+- Optional synchronisatieframeworks 
+API waar je iets naartoe stuurt 
+
+Slaat op in database maar zodra je dan weer verbinding hebt dan wordt alles gesynchroniseerd 
+
+Implementatie best practice
+1. Progressive enhancement 
+- Dit kan ook zonder internet 
+2. Cache validatie 
+3. Background sync
+4. Error handling
+5. Performance optimization 
+- lazy loading 
+
+
+DLR liftinspedties 
 
 
