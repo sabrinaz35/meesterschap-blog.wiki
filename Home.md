@@ -891,5 +891,11 @@ melonland server
 
 Prefers reduced motion ook bij de trails can de muis.
 
+Hoe kan je een persoonlijke fun website accesible maken en is dit per se nodig? 
+
+Ze liet een aantal websites zien gebaseerd op geluid.
+Alt text is also part of the art. 
+Je eigen alt text selfie
+
 
 
