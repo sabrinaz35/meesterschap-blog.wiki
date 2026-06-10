@@ -857,4 +857,27 @@ Implementatie best practice
 
 DLR liftinspedties 
 
+## The web you want dag 2
+
+### Cyd Stumpel 
+- Prefers enhanced motion
+
+Open standards op de web. 
+
+Een downside is dat het snel gekopieerd wordt door andere.
+
+The web is a tool. Progressive enhancements. How we implement them.
+Example: escalator, if it stops dan kan je alsnog lopen.
+
+Graceful degredation. 
+
+Different strategies
+
+core task, wat is mijn doel om dit te gebruiken.
+HTML first - een naam toevoegen bij details name=" " zorgt ervoor dat er maar een tegelijkertijd open gaat.
+
+interpolate: allow-keywords; - kan je van size 0 naar size auto animeren
+content-visibility 0.4 allow-descrete
+
+
 
