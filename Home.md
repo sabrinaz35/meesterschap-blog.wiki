@@ -879,5 +879,17 @@ HTML first - een naam toevoegen bij details name=" " zorgt ervoor dat er maar ee
 interpolate: allow-keywords; - kan je van size 0 naar size auto animeren
 content-visibility 0.4 allow-descrete
 
+### Sarah
+**whimsically**
+she misses the old web:
+- web rings
+- blog rolls
+- guestbooks 
+
+Veel mensen bouwen hun eigen sites. sleek and professional
+melonland server
+
+Prefers reduced motion ook bij de trails can de muis.
+
 
 
