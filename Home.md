@@ -903,3 +903,8 @@ Everthing is breaking and nothing is repaired.
 Something that is build to last.
 Een camera van vroeger die toen al een hoge resolutie heeft.
 
+## Jeremy Keith
+All the way back. To the first website
+216 websave colors, #11ff00 was 3 sets of duplicated colors
+hwb()/lab()
+
