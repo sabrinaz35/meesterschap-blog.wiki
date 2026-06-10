@@ -897,5 +897,9 @@ Ze liet een aantal websites zien gebaseerd op geluid.
 Alt text is also part of the art. 
 Je eigen alt text selfie
 
+## Johannes Odland
+Everthing is breaking and nothing is repaired.
 
+Something that is build to last.
+Een camera van vroeger die toen al een hoge resolutie heeft.
 
