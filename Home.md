@@ -908,3 +908,8 @@ All the way back. To the first website
 216 websave colors, #11ff00 was 3 sets of duplicated colors
 hwb()/lab()
 
+waarom is een font niet 1-9 en wel 100-900
+Je kan verschillende font-weight options hebben.
+
+png is meer performance 
+flash movie om vector bestanden te krijgen
