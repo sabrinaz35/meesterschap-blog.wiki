@@ -93,8 +93,8 @@ playButtonTimeline.addEventListener("click", ()=> {
     }
 })
 ```
+<img width="1920" height="1080" alt="week1-timeline" src="https://github.com/user-attachments/assets/37625923-391c-415a-bc71-180ba9981bb7" />
 
-![week1-timeline.gif](Productbiografie%20-%20Sabrina/week1-timeline.gif)
 
 Daarnaast had ik omdat een van mijn leerdoelen is om goed overdraagbare code te schrijven ook even met Kerr meegekeken in hoe hij zoiets aanpakt. Hij gaf bijvoorbeeld als je met een if/else statement werkt en je wilt daarin iets met true or false terugkrijgen dan kan het altijd wel korter genoteerd worden.
 
@@ -106,7 +106,7 @@ Ook ben ik deze week wat wezen experimenteren met MotionPath van GSAP omdat we n
 
 Hier zijn we uiteindelijk niet mee verder gegaan, later uit de tests bleek namelijk dat de opdrachtgever wil gaan voor low hanging fruit, en niet al te moeilijk. Mila had ook een coole grafische ease function gemaakt, daar gaf ze ook al bij aan dat ze liever gewoon een dropdown heeft.
 
-![Screenshot 2026-06-08 at 21.10.34.png](Productbiografie%20-%20Sabrina/Screenshot_2026-06-08_at_21.10.34.png)
+<img width="1195" height="724" alt="Screenshot_2026-06-08_at_21 10 34" src="https://github.com/user-attachments/assets/d02c220b-8c97-4c42-8045-bbfff7624c7e" />
 
 Ook dit had een aantal haken en ogen, want hij maakt via deze een path, maar het update de svg nog niet waarin het moet komen en dat had wel mooi geweest als dat had gelukt nog.
 
@@ -121,8 +121,8 @@ In deze week ben ik bezig geweest met een ander leerdoel en dat is visueel esthe
 ### Keyframe icon/tracks + draggable feature
 
 Daarvoor heb ik de kleine icons gemaakt die tevoorschijn komen op het moment dat je een input aanpast.
+<img width="726" height="245" alt="Timeline_slider" src="https://github.com/user-attachments/assets/b817afc7-0d0e-469f-be6c-54325d7b4df4" />
 
-![Timeline slider.png](Productbiografie%20-%20Sabrina/Timeline_slider.png)
 
 Dit heb ik gedaan door een ruitje te maken in css, dat heb ik gedaan door een **corner-shape** te gebruiken, maar achteraf bleek een polygon beter te zijn omdat je dat op het element zelf gebruikt en niet de border, wat ik met dat andere wel had gedaan.
 
@@ -299,7 +299,8 @@ function updateRangeInputs () {
 
 ```
 
-![Screenshot 2026-06-18 at 20.18.51.png](Productbiografie%20-%20Sabrina/Screenshot_2026-06-18_at_20.18.51.png)
+<img width="1463" height="821" alt="Screenshot_2026-06-18_at_20 18 51" src="https://github.com/user-attachments/assets/7fe5437e-ae4f-401f-a3ec-c18b9c2f0768" />
+
 
 ### Recap week 2
 
@@ -432,8 +433,7 @@ animationData.getElements().keys().forEach(element =>{
     player.setProgress(0)
   }
 ```
-
-![buttons-keyframe-snapping.gif](Productbiografie%20-%20Sabrina/buttons-keyframe-snapping.gif)
+<img width="2940" height="1596" alt="buttons-keyframe-snapping" src="https://github.com/user-attachments/assets/0b69fa09-1775-4a3e-b0ad-0d37c0bf561d" />
 
 ### Preview button feature
 
@@ -514,11 +514,13 @@ Zie onderin de foto bij de tijdlijn recursivity ⬇️
 
 Ook heb ik de outline voor de woorden gefixt. In eerste instantie werd deze heel breed en groot. Waardoor het net blokken leken.
 
-![Screenshot 2026-06-09 at 14.02.51.png](Productbiografie%20-%20Sabrina/Screenshot_2026-06-09_at_14.02.51.png)
+<img width="362" height="435" alt="Screenshot_2026-06-09_at_14 02 51" src="https://github.com/user-attachments/assets/304f90de-b8ea-4556-a532-ccb81adca41d" />
+
 
 Dus uiteindelijk heb ik de steps aangepast van de width in de html en kan je max een kleine outline maken. Hieronder een voorbeeld daarvan, alleen de roze kleur zit er nu niet meer in, omdat een van de vereiste zwart/wit was. Dus we hebben alles wat tussen zwart en wit zit als optie gegeven.
 
-![Screenshot 2026-06-09 at 10.41.27.png](Productbiografie%20-%20Sabrina/Screenshot_2026-06-09_at_10.41.27.png)
+<img width="1470" height="740" alt="Screenshot_2026-06-09_at_10 41 27" src="https://github.com/user-attachments/assets/11d0ba47-0fe8-4348-8714-98efa633701b" />
+
 
 ### Recap week 4
 
@@ -595,7 +597,8 @@ Zoals een kopje met functionaliteiten, waarin duidelijk is wat welke button doet
 
 Uiteindelijk heeft Jeppe er nog even naar gekeken en wat opmerkingen en punten bijgevoegd die ook handig zijn en die heb ik vervolgens aangevuld. Zoals een functionaliteiten kopje, waarin duidelijk is wat welke button doet. Het leek mij onduidelijk om dit in woorden uit te leggen dus dit heb ik visueel gemaakt in Figma.
 
-![cheatsheet-animation-tool.png](Productbiografie%20-%20Sabrina/cheatsheet-animation-tool.png)
+<img width="1596" height="878" alt="cheatsheet-animation-tool" src="https://github.com/user-attachments/assets/577260b5-d31b-4957-8e8a-002babba7967" />
+
 
 Daarna hebben we samen met het groepje nog gekeken naar de readme en hebben we wat punten besproken die aangevuld moesten worden of juist toegevoegd. Dit was wel heel fijn, op een gegeven moment zie je het zelf niet helemaal meer en dan is het fijn dat er andere met je meekijken. 
 
@@ -609,9 +612,10 @@ Op woensdag hadden we de meeting met de opdrachtgever, we hebben daarvoor een pr
 
 ### EXPO
 
-Wij hebben uiteindelijk de opstelling voor de expo als volgt neergezet, met keyframe snoepjes om tussendoor lekker te snacken. Met een stappenplan hoe je een animatie het beste kan beginnen en kaartjes met begrippen waar je uiteindelijk mee kan oefenen als aansluiting op de PD van Marjolijn.
+Wij hebben uiteindelijk de opstelling voor de expo als volgt neergezet, met keyframe snoepjes om tussendoor lekker te snacken. Met een stappenplan hoe je een animatie het beste kan beginnen en kaartjes met begr
+<img width="4032" height="3024" alt="IMG_6582" src="https://github.com/user-attachments/assets/fc30e585-f9c8-446c-aaec-7dff1fd472dd" />
+ippen waar je uiteindelijk mee kan oefenen als aansluiting op de PD van Marjolijn.
 
-![IMG_6582.HEIC](Productbiografie%20-%20Sabrina/IMG_6582.heic)
 
 ## Reflectie meesterproef
 
